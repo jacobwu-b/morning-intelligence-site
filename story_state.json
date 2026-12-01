@@ -4,8 +4,24 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 28,
-      "summary": "The Nasdaq jumped 2.31% to 24,130, finishing above the 24,090 peak from earlier this week, as the AI trade rebounded with no single trigger. The overhangs on Nvidia are unchanged: the unresolved accounting probe and S&P Global Ratings' warning that it could cut Nvidia's credit rating by one notch. The open question is whether the rebound holds without fresh Nvidia-specific good news.",
+      "age_days": 31,
+      "summary": "The Nasdaq rose 1.45% to 24,479, a second straight rebound and a new high for this stretch. Real demand is showing up: AI orders lifted factory activity across most of Europe and Asia in November. Anthropic, the AI model developer, also delayed its next model to work on safety, and the market shrugged it off. The Nvidia overhangs are unchanged: the unresolved accounting probe and S&P Global Ratings' warning of a one-notch credit rating cut. The open question is whether the bounce survives without fresh Nvidia-specific good news and while small caps sit out.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "fed-leans-toward-hike",
+      "label": "Fed Eyes Another Hike",
+      "first_seen": "2026-10-07",
+      "age_days": 54,
+      "summary": "A hike at the Fed's decision early next month is the base case after PCE inflation at 3.8%, and Waller's half-point idea is still unechoed. Yields eased slightly today (10-year down 0.01 points, 30-year down 0.02), which suggests the market is holding its breath for the US jobs report. The open question is whether that report pushes the Fed toward a bigger move than a quarter-point.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "cross-asset-liquidation",
+      "label": "Forced Selling Everywhere",
+      "first_seen": "2026-11-20",
+      "age_days": 10,
+      "summary": "Gold rose another 0.72% to $3,665.80 alongside the Nasdaq's gain, so the two are rising together for a second session. That fits the reading that the cash-raising that sank both after the 2026-11-20 low has eased. The dollar index also rose 0.37%, so this is not yet a clean all-clear. The test is whether gold and tech fall together again.",
       "runs_since_update": 0
     },
     {
@@ -14,7 +30,7 @@
       "first_seen": "2026-10-05",
       "age_days": 53,
       "summary": "Brent edged up 0.88% to $95.44, just above $95, while WTI slipped 0.72% to $83.08. The US disabled a ship trying to leave Iran as Tehran vowed to confront the blockade, so the market still prices supply fear rather than lost barrels. The open question is whether a confirmed outage pushes prices decisively through $95.",
-      "runs_since_update": 0
+      "runs_since_update": 1
     },
     {
       "id": "global-bond-strain",
@@ -22,15 +38,7 @@
       "first_seen": "2026-10-21",
       "age_days": 37,
       "summary": "The 10-year yield rose 0.09 points to 4.94% and the 30-year rose 0.09 points to 5.32% as the growth scare faded and bonds stopped being bought as protection. That is the scenario this theme was waiting on: yields moving back toward 5.25% on the 10-year once recession fear eases. The open question is whether stocks can keep rising if yields keep climbing.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "fed-leans-toward-hike",
-      "label": "Fed Eyes Another Hike",
-      "first_seen": "2026-10-07",
-      "age_days": 51,
-      "summary": "PCE inflation at 3.8% all but locks in a hike at the Fed's decision early next month, and Waller's half-point idea is still unechoed by other policymakers. Stocks rallied today anyway, while yields rose rather than fell. The open question is whether the hike is truly priced in or a bigger move surprises.",
-      "runs_since_update": 0
+      "runs_since_update": 1
     },
     {
       "id": "new-tariff-round",
@@ -38,28 +46,10 @@
       "first_seen": "2026-11-25",
       "age_days": 2,
       "summary": "The administration's new 20% tariffs on 14 trading partners, including China, Japan and the EU, remain in place and add to import costs just as inflation re-accelerates. Refunds of earlier tariff payments are now flowing back to retailers and lifting their profits. The open question is whether partners retaliate and how much of the new cost lands on consumers.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "cross-asset-liquidation",
-      "label": "Forced Selling Everywhere",
-      "first_seen": "2026-11-20",
-      "age_days": 7,
-      "summary": "Gold rose 2.94% to $3,639.60 alongside a 2.31% Nasdaq gain, even though a firmer dollar and higher yields should have weighed on it. The likeliest reading is that the cash-raising that sank both since the 2026-11-20 low is easing. The test is whether gold and tech keep rising or fall together again.",
-      "runs_since_update": 0
+      "runs_since_update": 1
     }
   ],
   "historical_comps_used": [
-    {
-      "year": "2018",
-      "context": "From late September to Christmas Eve 2018, the S&P 500 fell almost 20% and the N",
-      "date_used": "2026-10-30"
-    },
-    {
-      "year": "1973",
-      "context": "The Nifty Fifty were the era's can't-miss growth giants, bought at very high pri",
-      "date_used": "2026-10-30"
-    },
     {
       "year": "1991",
       "context": "On January 17, 1991, when the US-led air campaign against Iraq began, crude fell",
@@ -118,30 +108,6 @@
   ],
   "open_watchlist": [
     {
-      "id": "w-2026-11-19-1",
-      "date_added": "2026-11-19",
-      "condition": "The 10-year Treasury yield closes above 5.25%.",
-      "meaning": "The AI-drives-rates argument would have bond-market confirmation, which is the sharpest pressure on high-priced tech shares.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-19-2",
-      "date_added": "2026-11-19",
-      "condition": "Anthropic shares close below $90.",
-      "meaning": "Demand for AI stock itself would be fading, so the IPO stops being a side effect and becomes a signal.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-20-1",
-      "date_added": "2026-11-20",
-      "condition": "The Nasdaq closes below 22,000.",
-      "meaning": "The AI sell-off is extending past Friday's drop, which would mean the funding doubt is deepening and not stabilizing.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-11-23-1",
       "date_added": "2026-11-23",
       "condition": "Nvidia shares close below $150.",
@@ -194,6 +160,30 @@
       "date_added": "2026-11-27",
       "condition": "The Fed's decision early next month raises rates by a half-point or more (double the usual quarter-point step).",
       "meaning": "A bigger hike than expected would show Waller's half-point idea won broader support and would test whether stocks can keep shrugging off tightening.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-11-30-1",
+      "date_added": "2026-11-30",
+      "condition": "The VIX closes below 20.",
+      "meaning": "The fear gauge would confirm that the forced selling has really ended and the rebound is more than a one-day bounce.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-11-30-2",
+      "date_added": "2026-11-30",
+      "condition": "Brent crude closes above $100.",
+      "meaning": "Supply fear in the Gulf would be turning into real price pressure, adding to inflation the Fed is already fighting.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-11-30-3",
+      "date_added": "2026-11-30",
+      "condition": "Gold falls 1% or more on a day the Nasdaq also falls 1% or more.",
+      "meaning": "Investors would be selling everything to raise cash again, and the liquidation theme would be back in control.",
       "status": "open",
       "outcome": ""
     }
