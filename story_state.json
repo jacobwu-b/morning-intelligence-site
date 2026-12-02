@@ -4,8 +4,32 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 31,
-      "summary": "The Nasdaq rose 1.45% to 24,479, a second straight rebound and a new high for this stretch. Real demand is showing up: AI orders lifted factory activity across most of Europe and Asia in November. Anthropic, the AI model developer, also delayed its next model to work on safety, and the market shrugged it off. The Nvidia overhangs are unchanged: the unresolved accounting probe and S&P Global Ratings' warning of a one-notch credit rating cut. The open question is whether the bounce survives without fresh Nvidia-specific good news and while small caps sit out.",
+      "age_days": 32,
+      "summary": "The Nasdaq gained another 1.31% to 24,800 as AI-driven orders keep lifting factory activity across Europe and Britain. Small caps lagged, with the Russell 2000 up only 0.54%, so the rebound is still led by big tech. Nvidia's unresolved accounting probe and the threat of a one-notch credit rating cut still hang over it.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "cross-asset-liquidation",
+      "label": "Forced Selling Everywhere",
+      "first_seen": "2026-11-20",
+      "age_days": 11,
+      "summary": "Gold fell 1.04% to $3,627.70 while the Nasdaq rose, so the two stopped moving together. That supports the reading that the cash-raising selling since the 2026-11-20 low has eased, and gold is now trading on yields and the dollar, which both rose. The test is whether gold and tech fall together again.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "gulf-oil-flows-recovering",
+      "label": "Gulf Oil Slowly Returns",
+      "first_seen": "2026-10-05",
+      "age_days": 57,
+      "summary": "Attacks on Gulf shipping are mounting. US crude (WTI) jumped 4.87% to $86.41, while Brent, the global benchmark, slipped 0.91% to $94.79. The market is paying up for US barrels but has not priced a confirmed outage. The open question is whether Brent breaks decisively through $100.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "global-bond-strain",
+      "label": "Global Borrowing Costs Climb",
+      "first_seen": "2026-10-21",
+      "age_days": 41,
+      "summary": "The 10-year Treasury yield crossed 5% today, rising 0.13 points to 5.05%, and the 30-year rose 0.11 points to 5.41%. Strong factory surveys in Britain and the euro area, plus oil's climb, have pushed investors out of bonds. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
       "runs_since_update": 0
     },
     {
@@ -14,30 +38,6 @@
       "first_seen": "2026-10-07",
       "age_days": 54,
       "summary": "A hike at the Fed's decision early next month is the base case after PCE inflation at 3.8%, and Waller's half-point idea is still unechoed. Yields eased slightly today (10-year down 0.01 points, 30-year down 0.02), which suggests the market is holding its breath for the US jobs report. The open question is whether that report pushes the Fed toward a bigger move than a quarter-point.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "cross-asset-liquidation",
-      "label": "Forced Selling Everywhere",
-      "first_seen": "2026-11-20",
-      "age_days": 10,
-      "summary": "Gold rose another 0.72% to $3,665.80 alongside the Nasdaq's gain, so the two are rising together for a second session. That fits the reading that the cash-raising that sank both after the 2026-11-20 low has eased. The dollar index also rose 0.37%, so this is not yet a clean all-clear. The test is whether gold and tech fall together again.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "gulf-oil-flows-recovering",
-      "label": "Gulf Oil Slowly Returns",
-      "first_seen": "2026-10-05",
-      "age_days": 53,
-      "summary": "Brent edged up 0.88% to $95.44, just above $95, while WTI slipped 0.72% to $83.08. The US disabled a ship trying to leave Iran as Tehran vowed to confront the blockade, so the market still prices supply fear rather than lost barrels. The open question is whether a confirmed outage pushes prices decisively through $95.",
-      "runs_since_update": 1
-    },
-    {
-      "id": "global-bond-strain",
-      "label": "Global Borrowing Costs Climb",
-      "first_seen": "2026-10-21",
-      "age_days": 37,
-      "summary": "The 10-year yield rose 0.09 points to 4.94% and the 30-year rose 0.09 points to 5.32% as the growth scare faded and bonds stopped being bought as protection. That is the scenario this theme was waiting on: yields moving back toward 5.25% on the 10-year once recession fear eases. The open question is whether stocks can keep rising if yields keep climbing.",
       "runs_since_update": 1
     },
     {
@@ -46,7 +46,7 @@
       "first_seen": "2026-11-25",
       "age_days": 2,
       "summary": "The administration's new 20% tariffs on 14 trading partners, including China, Japan and the EU, remain in place and add to import costs just as inflation re-accelerates. Refunds of earlier tariff payments are now flowing back to retailers and lifting their profits. The open question is whether partners retaliate and how much of the new cost lands on consumers.",
-      "runs_since_update": 1
+      "runs_since_update": 2
     }
   ],
   "historical_comps_used": [
@@ -108,26 +108,10 @@
   ],
   "open_watchlist": [
     {
-      "id": "w-2026-11-23-1",
-      "date_added": "2026-11-23",
-      "condition": "Nvidia shares close below $150.",
-      "meaning": "A drop of about 9% from today's $165.05 close would show the CEO-return relief is fading while the accounting probe still hangs over the stock.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-11-23-2",
       "date_added": "2026-11-23",
       "condition": "Gold closes below $3,500.",
       "meaning": "That would take gold under its prior session's forced-selling low and show the cash-raising phase is resuming rather than ending.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-24-1",
-      "date_added": "2026-11-24",
-      "condition": "WTI crude closes above $85.",
-      "meaning": "Oil is pricing actual supply loss from the Houthi threats, not just a risk premium, which adds to inflation pressure ahead of Fed decisions.",
       "status": "open",
       "outcome": ""
     },
@@ -164,14 +148,6 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-11-30-1",
-      "date_added": "2026-11-30",
-      "condition": "The VIX closes below 20.",
-      "meaning": "The fear gauge would confirm that the forced selling has really ended and the rebound is more than a one-day bounce.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-11-30-2",
       "date_added": "2026-11-30",
       "condition": "Brent crude closes above $100.",
@@ -184,6 +160,30 @@
       "date_added": "2026-11-30",
       "condition": "Gold falls 1% or more on a day the Nasdaq also falls 1% or more.",
       "meaning": "Investors would be selling everything to raise cash again, and the liquidation theme would be back in control.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-01-0",
+      "date_added": "2026-12-01",
+      "condition": "The 10-year Treasury yield closes above 5.25%.",
+      "meaning": "It would confirm the bond sell-off is still escalating and put real strain on the stock rally.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-01-1",
+      "date_added": "2026-12-01",
+      "condition": "The S&P 500 falls 1% or more on a day the 10-year yield closes at or above 5.05%.",
+      "meaning": "It would show stocks have stopped tolerating 5% yields and the 'yields up because growth is strong' reading has broken.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-01-3",
+      "date_added": "2026-12-01",
+      "condition": "The Nasdaq closes above 25,000.",
+      "meaning": "It would show the AI rebound is gathering strength despite 5% yields and the unresolved Nvidia overhangs.",
       "status": "open",
       "outcome": ""
     }
