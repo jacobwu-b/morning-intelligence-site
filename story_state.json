@@ -4,32 +4,32 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 32,
-      "summary": "The Nasdaq gained another 1.31% to 24,800 as AI-driven orders keep lifting factory activity across Europe and Britain. Small caps lagged, with the Russell 2000 up only 0.54%, so the rebound is still led by big tech. Nvidia's unresolved accounting probe and the threat of a one-notch credit rating cut still hang over it.",
+      "age_days": 33,
+      "summary": "The Nasdaq slipped 0.45% to 24,689 while the Russell 2000 gained 0.55%, so big tech lagged and the rebound paused. The VIX fell, so this was a reshuffle, not a flight. Nvidia's unresolved accounting probe and the threat of a one-notch credit rating cut still hang over the group.",
       "runs_since_update": 0
     },
     {
       "id": "cross-asset-liquidation",
       "label": "Forced Selling Everywhere",
       "first_seen": "2026-11-20",
-      "age_days": 11,
-      "summary": "Gold fell 1.04% to $3,627.70 while the Nasdaq rose, so the two stopped moving together. That supports the reading that the cash-raising selling since the 2026-11-20 low has eased, and gold is now trading on yields and the dollar, which both rose. The test is whether gold and tech fall together again.",
+      "age_days": 12,
+      "summary": "Gold rose 1.43% to $3,679.50 on a day the dollar and yields rose and the Nasdaq fell, so it has stopped trading on rates and stopped falling with tech. The cash-raising selling since the 2026-11-20 low looks over, and gold is again acting as protection against Gulf risk. The test is whether gold and tech fall together again.",
       "runs_since_update": 0
     },
     {
       "id": "gulf-oil-flows-recovering",
       "label": "Gulf Oil Slowly Returns",
       "first_seen": "2026-10-05",
-      "age_days": 57,
-      "summary": "Attacks on Gulf shipping are mounting. US crude (WTI) jumped 4.87% to $86.41, while Brent, the global benchmark, slipped 0.91% to $94.79. The market is paying up for US barrels but has not priced a confirmed outage. The open question is whether Brent breaks decisively through $100.",
+      "age_days": 58,
+      "summary": "WTI rose to $86.99 and Brent to $95.33 after an intercepted Houthi missile sent shrapnel into a Riyadh office tower. Gulf shipping attacks are still mounting and the market has not priced a confirmed outage. The open question is whether Brent breaks decisively through $100.",
       "runs_since_update": 0
     },
     {
       "id": "global-bond-strain",
       "label": "Global Borrowing Costs Climb",
       "first_seen": "2026-10-21",
-      "age_days": 41,
-      "summary": "The 10-year Treasury yield crossed 5% today, rising 0.13 points to 5.05%, and the 30-year rose 0.11 points to 5.41%. Strong factory surveys in Britain and the euro area, plus oil's climb, have pushed investors out of bonds. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
+      "age_days": 42,
+      "summary": "The 10-year Treasury yield rose to 5.08% and the 30-year to 5.43%, holding above the 5% line crossed earlier. Stocks are still tolerating these levels. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
       "runs_since_update": 0
     },
     {
@@ -38,7 +38,7 @@
       "first_seen": "2026-10-07",
       "age_days": 54,
       "summary": "A hike at the Fed's decision early next month is the base case after PCE inflation at 3.8%, and Waller's half-point idea is still unechoed. Yields eased slightly today (10-year down 0.01 points, 30-year down 0.02), which suggests the market is holding its breath for the US jobs report. The open question is whether that report pushes the Fed toward a bigger move than a quarter-point.",
-      "runs_since_update": 1
+      "runs_since_update": 2
     },
     {
       "id": "new-tariff-round",
@@ -46,7 +46,7 @@
       "first_seen": "2026-11-25",
       "age_days": 2,
       "summary": "The administration's new 20% tariffs on 14 trading partners, including China, Japan and the EU, remain in place and add to import costs just as inflation re-accelerates. Refunds of earlier tariff payments are now flowing back to retailers and lifting their profits. The open question is whether partners retaliate and how much of the new cost lands on consumers.",
-      "runs_since_update": 2
+      "runs_since_update": 3
     }
   ],
   "historical_comps_used": [
@@ -108,22 +108,6 @@
   ],
   "open_watchlist": [
     {
-      "id": "w-2026-11-23-2",
-      "date_added": "2026-11-23",
-      "condition": "Gold closes below $3,500.",
-      "meaning": "That would take gold under its prior session's forced-selling low and show the cash-raising phase is resuming rather than ending.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-24-2",
-      "date_added": "2026-11-24",
-      "condition": "The VIX closes above 30.",
-      "meaning": "The quiet rotation has turned into a renewed panic, which would bring back forced selling across assets.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-11-25-2",
       "date_added": "2026-11-25",
       "condition": "S&P Global Ratings cuts Nvidia's credit rating by one notch.",
@@ -184,6 +168,22 @@
       "date_added": "2026-12-01",
       "condition": "The Nasdaq closes above 25,000.",
       "meaning": "It would show the AI rebound is gathering strength despite 5% yields and the unresolved Nvidia overhangs.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-02-0",
+      "date_added": "2026-12-02",
+      "condition": "Gold closes above $3,750.",
+      "meaning": "Insurance buying is extending, so the market is treating Gulf risk as more than a one-day scare.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-02-1",
+      "date_added": "2026-12-02",
+      "condition": "WTI crude closes above $90.",
+      "meaning": "The premium for US barrels is deepening, which makes a Brent push through $100 more likely and the oil-inflation chain stronger.",
       "status": "open",
       "outcome": ""
     }
