@@ -4,8 +4,32 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 33,
-      "summary": "The Nasdaq slipped 0.45% to 24,689 while the Russell 2000 gained 0.55%, so big tech lagged and the rebound paused. The VIX fell, so this was a reshuffle, not a flight. Nvidia's unresolved accounting probe and the threat of a one-notch credit rating cut still hang over the group.",
+      "age_days": 34,
+      "summary": "The Nasdaq rose 0.34% to 24,773 and beat the Russell 2000's 0.09% dip, so big tech led and the rebound resumed. Nvidia's accounting probe and the threat of a one-notch credit rating cut still hang over the group. The test is whether the Nasdaq can reach 25,000.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "gulf-oil-flows-recovering",
+      "label": "Gulf Oil Slowly Returns",
+      "first_seen": "2026-10-05",
+      "age_days": 59,
+      "summary": "WTI fell to $84.36 and Brent to $92.94, giving back the premium added after the intercepted Houthi missile. Shipping attacks continue, but no confirmed outage has hit supply. The open question is whether Brent stays well below $100 or the premium rebuilds.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "fed-leans-toward-hike",
+      "label": "Fed Eyes Another Hike",
+      "first_seen": "2026-10-07",
+      "age_days": 57,
+      "summary": "A hike at the Fed's decision early next month remains the base case after PCE inflation (the Fed's preferred price gauge) of 3.8%. The 10-year yield was unchanged at 5.08% today, so the market is waiting on Friday's jobs report, which economists expect to show slow hiring after October's upside surprise. A hot report raises the odds of a half-point move.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "gold-without-oil",
+      "label": "Gold Without Oil",
+      "first_seen": "2026-12-03",
+      "age_days": 0,
+      "summary": "Gold rose 2.48% to $3,770.90 on a day WTI fell 3.02% and the dollar gained 0.19%, so neither Gulf risk nor falling yields explains it. The working explanation is stress in currencies and debt, with the rupiah at a record low as the visible example. It is confirmed if gold holds above $3,750 while oil stays soft, and undercut if it falls back under $3,700.",
       "runs_since_update": 0
     },
     {
@@ -14,15 +38,7 @@
       "first_seen": "2026-11-20",
       "age_days": 12,
       "summary": "Gold rose 1.43% to $3,679.50 on a day the dollar and yields rose and the Nasdaq fell, so it has stopped trading on rates and stopped falling with tech. The cash-raising selling since the 2026-11-20 low looks over, and gold is again acting as protection against Gulf risk. The test is whether gold and tech fall together again.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "gulf-oil-flows-recovering",
-      "label": "Gulf Oil Slowly Returns",
-      "first_seen": "2026-10-05",
-      "age_days": 58,
-      "summary": "WTI rose to $86.99 and Brent to $95.33 after an intercepted Houthi missile sent shrapnel into a Riyadh office tower. Gulf shipping attacks are still mounting and the market has not priced a confirmed outage. The open question is whether Brent breaks decisively through $100.",
-      "runs_since_update": 0
+      "runs_since_update": 1
     },
     {
       "id": "global-bond-strain",
@@ -30,36 +46,10 @@
       "first_seen": "2026-10-21",
       "age_days": 42,
       "summary": "The 10-year Treasury yield rose to 5.08% and the 30-year to 5.43%, holding above the 5% line crossed earlier. Stocks are still tolerating these levels. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "fed-leans-toward-hike",
-      "label": "Fed Eyes Another Hike",
-      "first_seen": "2026-10-07",
-      "age_days": 54,
-      "summary": "A hike at the Fed's decision early next month is the base case after PCE inflation at 3.8%, and Waller's half-point idea is still unechoed. Yields eased slightly today (10-year down 0.01 points, 30-year down 0.02), which suggests the market is holding its breath for the US jobs report. The open question is whether that report pushes the Fed toward a bigger move than a quarter-point.",
-      "runs_since_update": 2
-    },
-    {
-      "id": "new-tariff-round",
-      "label": "New 20% Tariff Round",
-      "first_seen": "2026-11-25",
-      "age_days": 2,
-      "summary": "The administration's new 20% tariffs on 14 trading partners, including China, Japan and the EU, remain in place and add to import costs just as inflation re-accelerates. Refunds of earlier tariff payments are now flowing back to retailers and lifting their profits. The open question is whether partners retaliate and how much of the new cost lands on consumers.",
-      "runs_since_update": 3
+      "runs_since_update": 1
     }
   ],
   "historical_comps_used": [
-    {
-      "year": "1991",
-      "context": "On January 17, 1991, when the US-led air campaign against Iraq began, crude fell",
-      "date_used": "2026-11-04"
-    },
-    {
-      "year": "2022",
-      "context": "After Russia invaded Ukraine, Brent closed near $128 on March 8, 2022, then fell",
-      "date_used": "2026-11-04"
-    },
     {
       "year": "2000",
       "context": "In April 2000, a federal judge ruled that Microsoft had illegally abused its mon",
@@ -108,30 +98,6 @@
   ],
   "open_watchlist": [
     {
-      "id": "w-2026-11-25-2",
-      "date_added": "2026-11-25",
-      "condition": "S&P Global Ratings cuts Nvidia's credit rating by one notch.",
-      "meaning": "The governance concerns would become a formal downgrade, extending the overhang on the AI leader.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-27-0",
-      "date_added": "2026-11-27",
-      "condition": "The Nasdaq closes below 23,586, its close before today's rally.",
-      "meaning": "Gives back all of today's gain and says the selling pressure only paused, so the AI rebound was a bounce rather than a recovery.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-27-3",
-      "date_added": "2026-11-27",
-      "condition": "The Fed's decision early next month raises rates by a half-point or more (double the usual quarter-point step).",
-      "meaning": "A bigger hike than expected would show Waller's half-point idea won broader support and would test whether stocks can keep shrugging off tightening.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-11-30-2",
       "date_added": "2026-11-30",
       "condition": "Brent crude closes above $100.",
@@ -172,18 +138,42 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-02-0",
-      "date_added": "2026-12-02",
-      "condition": "Gold closes above $3,750.",
-      "meaning": "Insurance buying is extending, so the market is treating Gulf risk as more than a one-day scare.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-12-02-1",
       "date_added": "2026-12-02",
       "condition": "WTI crude closes above $90.",
       "meaning": "The premium for US barrels is deepening, which makes a Brent push through $100 more likely and the oil-inflation chain stronger.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-03-0",
+      "date_added": "2026-12-03",
+      "condition": "Gold closes below $3,700.",
+      "meaning": "Today's surge would be fully reversed, which says it was a one-day scramble rather than a lasting flight from currencies.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-03-1",
+      "date_added": "2026-12-03",
+      "condition": "Brent crude closes below $90.",
+      "meaning": "The Gulf risk premium has largely drained out, which would ease the inflation pressure behind the Fed's hike.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-03-2",
+      "date_added": "2026-12-03",
+      "condition": "The dollar index closes above 106.",
+      "meaning": "A stronger dollar would deepen the strain on countries that borrow in dollars, the stress the gold move appears to be reflecting.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-03-3",
+      "date_added": "2026-12-03",
+      "condition": "Indonesia's rupiah sets another record low against the dollar.",
+      "meaning": "Currency stress is spreading despite central bank spending, which supports reading gold's jump as a currency and debt warning.",
       "status": "open",
       "outcome": ""
     }
