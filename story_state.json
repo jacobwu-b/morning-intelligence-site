@@ -4,32 +4,32 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 34,
-      "summary": "The Nasdaq rose 0.34% to 24,773 and beat the Russell 2000's 0.09% dip, so big tech led and the rebound resumed. Nvidia's accounting probe and the threat of a one-notch credit rating cut still hang over the group. The test is whether the Nasdaq can reach 25,000.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "gulf-oil-flows-recovering",
-      "label": "Gulf Oil Slowly Returns",
-      "first_seen": "2026-10-05",
-      "age_days": 59,
-      "summary": "WTI fell to $84.36 and Brent to $92.94, giving back the premium added after the intercepted Houthi missile. Shipping attacks continue, but no confirmed outage has hit supply. The open question is whether Brent stays well below $100 or the premium rebuilds.",
+      "age_days": 35,
+      "summary": "The Nasdaq fell 2.37% to 24,187 on a day the Russell 2000 slipped only 0.21%, so the damage was concentrated in big tech and the AI leaders. A warning from the OECD (the rich-world economic research group) that an AI-driven stock crash could cut global growth added fuel. Nvidia's accounting probe and the threat of a credit rating cut still hang over the group. The 25,000 line is now about 3% away and is the level to reclaim.",
       "runs_since_update": 0
     },
     {
       "id": "fed-leans-toward-hike",
       "label": "Fed Eyes Another Hike",
       "first_seen": "2026-10-07",
-      "age_days": 57,
-      "summary": "A hike at the Fed's decision early next month remains the base case after PCE inflation (the Fed's preferred price gauge) of 3.8%. The 10-year yield was unchanged at 5.08% today, so the market is waiting on Friday's jobs report, which economists expect to show slow hiring after October's upside surprise. A hot report raises the odds of a half-point move.",
+      "age_days": 58,
+      "summary": "A hike at next week's decision is still the market's base case, with PCE inflation at 3.8%. The jobs report did not remove it, because the 10-year yield fell only to 5.02%. The question has moved from how big the hike is to whether the Fed hikes into falling employment.",
       "runs_since_update": 0
     },
     {
       "id": "gold-without-oil",
       "label": "Gold Without Oil",
       "first_seen": "2026-12-03",
+      "age_days": 1,
+      "summary": "Gold rose 0.33% to $3,783.30 while WTI fell 1.43% and the dollar eased, so it is holding above $3,750 with oil soft. That fits the reading that gold is protection against stress in currencies and debt, not Gulf risk. The reading is undercut if gold falls back under $3,700.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "jobs-stall-no-fed-cushion",
+      "label": "Jobs Stall, No Cushion",
+      "first_seen": "2026-12-04",
       "age_days": 0,
-      "summary": "Gold rose 2.48% to $3,770.90 on a day WTI fell 3.02% and the dollar gained 0.19%, so neither Gulf risk nor falling yields explains it. The working explanation is stress in currencies and debt, with the rupiah at a record low as the visible example. It is confirmed if gold holds above $3,750 while oil stays soft, and undercut if it falls back under $3,700.",
+      "summary": "The November report showed a loss of 6,000 jobs against expectations of gains, with two prior months revised down by 78,000 combined. The unemployment rate held at 4% only because people left the labor force. Stocks sold off instead of rallying because inflation is high enough that traders still expect a Fed hike next week. What is open is whether the Fed hikes anyway and how it describes the job losses.",
       "runs_since_update": 0
     },
     {
@@ -38,7 +38,7 @@
       "first_seen": "2026-11-20",
       "age_days": 12,
       "summary": "Gold rose 1.43% to $3,679.50 on a day the dollar and yields rose and the Nasdaq fell, so it has stopped trading on rates and stopped falling with tech. The cash-raising selling since the 2026-11-20 low looks over, and gold is again acting as protection against Gulf risk. The test is whether gold and tech fall together again.",
-      "runs_since_update": 1
+      "runs_since_update": 2
     },
     {
       "id": "global-bond-strain",
@@ -46,20 +46,10 @@
       "first_seen": "2026-10-21",
       "age_days": 42,
       "summary": "The 10-year Treasury yield rose to 5.08% and the 30-year to 5.43%, holding above the 5% line crossed earlier. Stocks are still tolerating these levels. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
-      "runs_since_update": 1
+      "runs_since_update": 2
     }
   ],
   "historical_comps_used": [
-    {
-      "year": "2000",
-      "context": "In April 2000, a federal judge ruled that Microsoft had illegally abused its mon",
-      "date_used": "2026-11-05"
-    },
-    {
-      "year": "2024",
-      "context": "On August 5, 2024, the Nasdaq fell about 3.4% and the VIX spiked as a crowded, b",
-      "date_used": "2026-11-05"
-    },
     {
       "year": "2013",
       "context": "In May 2013 the Fed hinted it would slow its bond buying, and the 10-year Treasu",
@@ -94,41 +84,19 @@
       "year": "2025",
       "context": "On April 9, 2025, the administration paused most of its steep new tariffs and th",
       "date_used": "2026-11-27"
+    },
+    {
+      "year": "1974",
+      "context": "The US was in recession in 1973\u201375, losing jobs while consumer inflation climbed",
+      "date_used": "2026-12-04"
+    },
+    {
+      "year": "1982",
+      "context": "Fed Chair Paul Volcker held interest rates near 20% in 1981 and kept them high a",
+      "date_used": "2026-12-04"
     }
   ],
   "open_watchlist": [
-    {
-      "id": "w-2026-11-30-2",
-      "date_added": "2026-11-30",
-      "condition": "Brent crude closes above $100.",
-      "meaning": "Supply fear in the Gulf would be turning into real price pressure, adding to inflation the Fed is already fighting.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-11-30-3",
-      "date_added": "2026-11-30",
-      "condition": "Gold falls 1% or more on a day the Nasdaq also falls 1% or more.",
-      "meaning": "Investors would be selling everything to raise cash again, and the liquidation theme would be back in control.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-12-01-0",
-      "date_added": "2026-12-01",
-      "condition": "The 10-year Treasury yield closes above 5.25%.",
-      "meaning": "It would confirm the bond sell-off is still escalating and put real strain on the stock rally.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-12-01-1",
-      "date_added": "2026-12-01",
-      "condition": "The S&P 500 falls 1% or more on a day the 10-year yield closes at or above 5.05%.",
-      "meaning": "It would show stocks have stopped tolerating 5% yields and the 'yields up because growth is strong' reading has broken.",
-      "status": "open",
-      "outcome": ""
-    },
     {
       "id": "w-2026-12-01-3",
       "date_added": "2026-12-01",
@@ -174,6 +142,38 @@
       "date_added": "2026-12-03",
       "condition": "Indonesia's rupiah sets another record low against the dollar.",
       "meaning": "Currency stress is spreading despite central bank spending, which supports reading gold's jump as a currency and debt warning.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-04-0",
+      "date_added": "2026-12-04",
+      "condition": "The Fed holds interest rates steady at next week's decision instead of raising them.",
+      "meaning": "The jobs losses outweighed inflation at the Fed, which would calm yields and tech.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-04-1",
+      "date_added": "2026-12-04",
+      "condition": "The 10-year Treasury yield closes below 4.90%.",
+      "meaning": "Markets are shifting from fearing inflation to fearing recession, which would confirm the job report is the main force in play.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-04-2",
+      "date_added": "2026-12-04",
+      "condition": "The VIX closes above 25.",
+      "meaning": "Today's jolt is becoming sustained stress, and investors are paying up for protection beyond a one-day reaction.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-04-3",
+      "date_added": "2026-12-04",
+      "condition": "The Nasdaq closes below 23,500.",
+      "meaning": "The AI sell-off is feeding on itself and no longer just reacting to one jobs report.",
       "status": "open",
       "outcome": ""
     }
