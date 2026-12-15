@@ -4,24 +4,32 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 35,
-      "summary": "The Nasdaq fell 2.37% to 24,187 on a day the Russell 2000 slipped only 0.21%, so the damage was concentrated in big tech and the AI leaders. A warning from the OECD (the rich-world economic research group) that an AI-driven stock crash could cut global growth added fuel. Nvidia's accounting probe and the threat of a credit rating cut still hang over the group. The 25,000 line is now about 3% away and is the level to reclaim.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "fed-leans-toward-hike",
-      "label": "Fed Eyes Another Hike",
-      "first_seen": "2026-10-07",
-      "age_days": 58,
-      "summary": "A hike at next week's decision is still the market's base case, with PCE inflation at 3.8%. The jobs report did not remove it, because the 10-year yield fell only to 5.02%. The question has moved from how big the hike is to whether the Fed hikes into falling employment.",
+      "age_days": 45,
+      "summary": "The Nasdaq closed at 23,309, below 23,500, and tech fell slightly more than small caps (Russell 2000 down 0.97%). The 25,000 reclaim level is now roughly 7% above the market. The accounting-probe and credit-rating overhangs on the AI leaders are unresolved.",
       "runs_since_update": 0
     },
     {
       "id": "gold-without-oil",
       "label": "Gold Without Oil",
       "first_seen": "2026-12-03",
-      "age_days": 1,
-      "summary": "Gold rose 0.33% to $3,783.30 while WTI fell 1.43% and the dollar eased, so it is holding above $3,750 with oil soft. That fits the reading that gold is protection against stress in currencies and debt, not Gulf risk. The reading is undercut if gold falls back under $3,700.",
+      "age_days": 11,
+      "summary": "Gold closed under $3,700 with oil quiet (WTI $77.52, Brent $84.78), which undercuts the reading that gold is pure protection against currency and debt stress. One close is a warning, not a verdict. A quick return above $3,700 would restore the reading; a slide toward $3,600 would show gold being sold as a source of cash.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "cross-asset-liquidation",
+      "label": "Forced Selling Everywhere",
+      "first_seen": "2026-11-20",
+      "age_days": 24,
+      "summary": "Gold fell 1.45% to $3,689.60 on the same day the Nasdaq fell 1.18% and the dollar rose 0.39%, so gold and tech fell together again. That is the failure the theme was built to watch for, though the VIX at 24.61 says this is a smaller round of cash-raising than the November low. What is open is whether the VIX closes above 25 and the dollar above 106, which would mark a genuine second wave.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "fed-independence-cook-hearing",
+      "label": "Fed Independence Test",
+      "first_seen": "2026-12-14",
+      "age_days": 0,
+      "summary": "The White House held a hearing on firing Fed Governor Lisa Cook even though the Supreme Court has ruled her firing illegal. A top Trump adviser said the Justice Department is not building a criminal case against her. Bond and currency markets barely reacted today, so investors are not yet treating it as a threat to the Fed's credibility.",
       "runs_since_update": 0
     },
     {
@@ -30,15 +38,7 @@
       "first_seen": "2026-12-04",
       "age_days": 0,
       "summary": "The November report showed a loss of 6,000 jobs against expectations of gains, with two prior months revised down by 78,000 combined. The unemployment rate held at 4% only because people left the labor force. Stocks sold off instead of rallying because inflation is high enough that traders still expect a Fed hike next week. What is open is whether the Fed hikes anyway and how it describes the job losses.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "cross-asset-liquidation",
-      "label": "Forced Selling Everywhere",
-      "first_seen": "2026-11-20",
-      "age_days": 12,
-      "summary": "Gold rose 1.43% to $3,679.50 on a day the dollar and yields rose and the Nasdaq fell, so it has stopped trading on rates and stopped falling with tech. The cash-raising selling since the 2026-11-20 low looks over, and gold is again acting as protection against Gulf risk. The test is whether gold and tech fall together again.",
-      "runs_since_update": 2
+      "runs_since_update": 1
     },
     {
       "id": "global-bond-strain",
@@ -46,30 +46,10 @@
       "first_seen": "2026-10-21",
       "age_days": 42,
       "summary": "The 10-year Treasury yield rose to 5.08% and the 30-year to 5.43%, holding above the 5% line crossed earlier. Stocks are still tolerating these levels. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
-      "runs_since_update": 2
+      "runs_since_update": 3
     }
   ],
   "historical_comps_used": [
-    {
-      "year": "2013",
-      "context": "In May 2013 the Fed hinted it would slow its bond buying, and the 10-year Treasu",
-      "date_used": "2026-11-06"
-    },
-    {
-      "year": "1994",
-      "context": "The Fed surprised markets by starting to raise rates in February 1994, taking it",
-      "date_used": "2026-11-06"
-    },
-    {
-      "year": "2008",
-      "context": "In July 2008 the European Central Bank raised its key rate to 4.25% to fight inf",
-      "date_used": "2026-11-13"
-    },
-    {
-      "year": "1990",
-      "context": "After Iraq invaded Kuwait in August 1990, oil roughly doubled to about $40 a bar",
-      "date_used": "2026-11-13"
-    },
     {
       "year": "2001",
       "context": "Telecom companies borrowed heavily to lay fiber-optic cable for internet traffic",
@@ -114,22 +94,6 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-03-0",
-      "date_added": "2026-12-03",
-      "condition": "Gold closes below $3,700.",
-      "meaning": "Today's surge would be fully reversed, which says it was a one-day scramble rather than a lasting flight from currencies.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-12-03-1",
-      "date_added": "2026-12-03",
-      "condition": "Brent crude closes below $90.",
-      "meaning": "The Gulf risk premium has largely drained out, which would ease the inflation pressure behind the Fed's hike.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-12-03-2",
       "date_added": "2026-12-03",
       "condition": "The dollar index closes above 106.",
@@ -154,14 +118,6 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-04-1",
-      "date_added": "2026-12-04",
-      "condition": "The 10-year Treasury yield closes below 4.90%.",
-      "meaning": "Markets are shifting from fearing inflation to fearing recession, which would confirm the job report is the main force in play.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-12-04-2",
       "date_added": "2026-12-04",
       "condition": "The VIX closes above 25.",
@@ -170,10 +126,18 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-04-3",
-      "date_added": "2026-12-04",
-      "condition": "The Nasdaq closes below 23,500.",
-      "meaning": "The AI sell-off is feeding on itself and no longer just reacting to one jobs report.",
+      "id": "w-2026-12-14-2",
+      "date_added": "2026-12-14",
+      "condition": "The White House formally removes Lisa Cook from the Fed board, or the Justice Department files criminal charges against her.",
+      "meaning": "The fight over Fed independence has escalated from a hearing to action, and the long-bond and dollar reaction would show whether markets treat it as a credibility threat.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-14-3",
+      "date_added": "2026-12-14",
+      "condition": "The 10-year Treasury yield closes back above 5.00%.",
+      "meaning": "Rising borrowing costs are again pressuring stocks, ending the brief relief seen today.",
       "status": "open",
       "outcome": ""
     }
