@@ -4,24 +4,40 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 45,
-      "summary": "The Nasdaq closed at 23,309, below 23,500, and tech fell slightly more than small caps (Russell 2000 down 0.97%). The 25,000 reclaim level is now roughly 7% above the market. The accounting-probe and credit-rating overhangs on the AI leaders are unresolved.",
+      "age_days": 46,
+      "summary": "The Nasdaq closed at 23,106, about 8% below the 25,000 reclaim level. JPMorgan and Jefferies cut their 2027 year-end S&P 500 targets, citing Fed uncertainty, AI investment risk and valuations. Tech fell less than the Russell 2000 and the Dow today, so this was not an AI-led sell-off. The accounting-probe and credit-rating overhangs on the AI leaders are unresolved.",
       "runs_since_update": 0
     },
     {
       "id": "gold-without-oil",
       "label": "Gold Without Oil",
       "first_seen": "2026-12-03",
-      "age_days": 11,
-      "summary": "Gold closed under $3,700 with oil quiet (WTI $77.52, Brent $84.78), which undercuts the reading that gold is pure protection against currency and debt stress. One close is a warning, not a verdict. A quick return above $3,700 would restore the reading; a slide toward $3,600 would show gold being sold as a source of cash.",
+      "age_days": 12,
+      "summary": "Gold rose 1.31% to $3,738.10, back above $3,700, while oil fell (WTI $76.08, Brent $83.17). That restores the reading that gold is protection against stress rather than a bet on energy prices. It is one close, and it comes on a day when long-term Treasury bonds failed to rally. The open question is whether gold holds above $3,700 if stocks keep sliding.",
       "runs_since_update": 0
     },
     {
       "id": "cross-asset-liquidation",
       "label": "Forced Selling Everywhere",
       "first_seen": "2026-11-20",
-      "age_days": 24,
-      "summary": "Gold fell 1.45% to $3,689.60 on the same day the Nasdaq fell 1.18% and the dollar rose 0.39%, so gold and tech fell together again. That is the failure the theme was built to watch for, though the VIX at 24.61 says this is a smaller round of cash-raising than the November low. What is open is whether the VIX closes above 25 and the dollar above 106, which would mark a genuine second wave.",
+      "age_days": 25,
+      "summary": "The VIX closed at 25.40, above 25, but the dollar fell to 105.72 (below 106) and gold rose. The forced-selling signature, where gold and tech fall together while the dollar rises, was absent today. So this reads as ordinary risk-off, not a second wave of cash-raising. A genuine second wave needs gold and the dollar to turn against stocks again.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "jobs-stall-no-fed-cushion",
+      "label": "Jobs Stall, No Cushion",
+      "first_seen": "2026-12-04",
+      "age_days": 11,
+      "summary": "November showed a loss of 6,000 jobs, with two prior months revised down by 78,000 combined, yet a Fed rate hike stays on the table. Today's wholesale price data was hot outside energy even as fuel fell, so a January hike remains in play. UK data shows the same squeeze, with wages stalled and unemployment rising just as the Bank of England is expected to raise rates. What is open is whether underlying price pressure cools or the job losses deepen enough to take the hike off the table.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "global-bond-strain",
+      "label": "Global Borrowing Costs Climb",
+      "first_seen": "2026-10-21",
+      "age_days": 55,
+      "summary": "The 10-year Treasury yield is 4.84% and the 30-year is 5.24%, so the 10-year is back below the 5% line it crossed earlier. Yields barely moved on a 1.3% stock drop. Bonds are not acting as a refuge, because inflation keeps buyers wary. The open question is whether the 10-year returns above 5% or falls as growth fears take over from inflation fears.",
       "runs_since_update": 0
     },
     {
@@ -30,23 +46,7 @@
       "first_seen": "2026-12-14",
       "age_days": 0,
       "summary": "The White House held a hearing on firing Fed Governor Lisa Cook even though the Supreme Court has ruled her firing illegal. A top Trump adviser said the Justice Department is not building a criminal case against her. Bond and currency markets barely reacted today, so investors are not yet treating it as a threat to the Fed's credibility.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "jobs-stall-no-fed-cushion",
-      "label": "Jobs Stall, No Cushion",
-      "first_seen": "2026-12-04",
-      "age_days": 0,
-      "summary": "The November report showed a loss of 6,000 jobs against expectations of gains, with two prior months revised down by 78,000 combined. The unemployment rate held at 4% only because people left the labor force. Stocks sold off instead of rallying because inflation is high enough that traders still expect a Fed hike next week. What is open is whether the Fed hikes anyway and how it describes the job losses.",
       "runs_since_update": 1
-    },
-    {
-      "id": "global-bond-strain",
-      "label": "Global Borrowing Costs Climb",
-      "first_seen": "2026-10-21",
-      "age_days": 42,
-      "summary": "The 10-year Treasury yield rose to 5.08% and the 30-year to 5.43%, holding above the 5% line crossed earlier. Stocks are still tolerating these levels. The open question is whether the 10-year reaches 5.25% and whether stocks keep ignoring it.",
-      "runs_since_update": 3
     }
   ],
   "historical_comps_used": [
@@ -74,6 +74,16 @@
       "year": "1982",
       "context": "Fed Chair Paul Volcker held interest rates near 20% in 1981 and kept them high a",
       "date_used": "2026-12-04"
+    },
+    {
+      "year": "2011",
+      "context": "The European Central Bank raised rates in April and July 2011, taking them to 1.",
+      "date_used": "2026-12-15"
+    },
+    {
+      "year": "1994",
+      "context": "The Fed doubled its key rate from 3% to 6% between February 1994 and February 19",
+      "date_used": "2026-12-15"
     }
   ],
   "open_watchlist": [
@@ -82,14 +92,6 @@
       "date_added": "2026-12-01",
       "condition": "The Nasdaq closes above 25,000.",
       "meaning": "It would show the AI rebound is gathering strength despite 5% yields and the unresolved Nvidia overhangs.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
-      "id": "w-2026-12-02-1",
-      "date_added": "2026-12-02",
-      "condition": "WTI crude closes above $90.",
-      "meaning": "The premium for US barrels is deepening, which makes a Brent push through $100 more likely and the oil-inflation chain stronger.",
       "status": "open",
       "outcome": ""
     },
@@ -118,14 +120,6 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-04-2",
-      "date_added": "2026-12-04",
-      "condition": "The VIX closes above 25.",
-      "meaning": "Today's jolt is becoming sustained stress, and investors are paying up for protection beyond a one-day reaction.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-12-14-2",
       "date_added": "2026-12-14",
       "condition": "The White House formally removes Lisa Cook from the Fed board, or the Justice Department files criminal charges against her.",
@@ -138,6 +132,38 @@
       "date_added": "2026-12-14",
       "condition": "The 10-year Treasury yield closes back above 5.00%.",
       "meaning": "Rising borrowing costs are again pressuring stocks, ending the brief relief seen today.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-15-0",
+      "date_added": "2026-12-15",
+      "condition": "The Bank of England raises interest rates this week.",
+      "meaning": "A hike into a stalled labor market would show central banks choosing inflation over jobs, which raises the odds the Fed does the same.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-15-1",
+      "date_added": "2026-12-15",
+      "condition": "The VIX closes above 30.",
+      "meaning": "Fear would have moved from a routine risk-off day to a broader panic, and the forced-selling theme would be back in play.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-15-2",
+      "date_added": "2026-12-15",
+      "condition": "Gold closes below $3,600.",
+      "meaning": "Gold would be getting sold for cash alongside stocks, which means today's haven bid has failed.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-15-3",
+      "date_added": "2026-12-15",
+      "condition": "The 10-year Treasury yield closes below 4.70%.",
+      "meaning": "Bonds would be pricing growth damage over inflation, a sign the market is starting to doubt that a hike can happen.",
       "status": "open",
       "outcome": ""
     }
