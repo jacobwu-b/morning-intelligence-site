@@ -4,16 +4,24 @@
       "id": "ai-spending-backlash",
       "label": "AI Spending Backlash",
       "first_seen": "2026-10-30",
-      "age_days": 49,
-      "summary": "The Nasdaq rose another 1.92% to 24,888 on word that the China chip export dispute was resolved, leaving it about 0.45% under the 25,000 reclaim level. Big tech led while the Russell 2000 gained 0.72%. The accounting-probe and credit-rating overhangs on the AI leaders are still unresolved, and the dispute settlement rests on a presidential statement, not a published rule. Micron's upcoming earnings remain the next test of chip demand.",
+      "age_days": 52,
+      "summary": "The Nasdaq rose 0.52% to 25,017, reclaiming the 25,000 line, and big tech led while the Russell 2000 gained a smaller 0.32%. The China chip export settlement rests on a presidential statement, not a published rule, and the accounting-probe and credit-rating overhangs on the AI leaders are still unresolved. Micron's earnings remain the next real test of chip demand.",
       "runs_since_update": 0
     },
     {
       "id": "gold-without-oil",
       "label": "Gold Without Oil",
       "first_seen": "2026-12-03",
-      "age_days": 15,
-      "summary": "Gold fell 1.52% to $3,677.90 as the dollar rebounded 0.23% to 106.29, which answers the open question: gold did not hold above $3,700 once the dollar stopped falling. That confirms the dollar, not fear, drove the prior jump. Gold now trades about 2% above the $3,600 line on the watchlist.",
+      "age_days": 18,
+      "summary": "Gold fell another 1.14% to $3,635.90 even as the dollar slipped 0.12%, so the dollar alone no longer explains gold's moves. Rising Treasury yields and returning appetite for stocks are pulling money away from an asset that pays no interest. Gold now sits about 1% above the $3,600 line on the watchlist.",
+      "runs_since_update": 0
+    },
+    {
+      "id": "stocks-vs-five-percent-yields",
+      "label": "Stocks vs 5% Yields",
+      "first_seen": "2026-12-21",
+      "age_days": 0,
+      "summary": "The 10-year Treasury yield closed at 5.01% (+0.03 pts) and the 30-year at 5.40%, while the S&P 500 and Nasdaq both rose. The Fed has already hiked into weak jobs data, Brent crude is near $90.61, and other central banks are signaling they will stay tight. Open question: whether the 30-year pushes toward 5.50% and finally forces stocks to reprice.",
       "runs_since_update": 0
     },
     {
@@ -22,15 +30,7 @@
       "first_seen": "2026-11-20",
       "age_days": 28,
       "summary": "The VIX fell to 17.39 while stocks rallied for a second straight session, and the dollar and gold moved on their own logic rather than together. The forced-selling signature, where everything falls at once while the dollar climbs, is absent. A return would need stocks to drop while gold and the dollar move against them again.",
-      "runs_since_update": 0
-    },
-    {
-      "id": "global-bond-strain",
-      "label": "Global Borrowing Costs Climb",
-      "first_seen": "2026-10-21",
-      "age_days": 58,
-      "summary": "The 10-year yield edged up to 4.98% and the 30-year to 5.37%, so the 10-year is still just under the 5% line while stocks surged. Brent crude closed at $90.02 as Yemen's Houthis said they targeted energy facilities across Saudi Arabia, though WTI slipped 0.32%. The open question is whether the 10-year closes back above 5%.",
-      "runs_since_update": 0
+      "runs_since_update": 1
     },
     {
       "id": "fed-independence-cook-hearing",
@@ -38,7 +38,7 @@
       "first_seen": "2026-12-14",
       "age_days": 4,
       "summary": "Trump said he wants Fed Governor Lisa Cook out as White House economic adviser Kevin Hassett prepares a report on her. Stocks and the VIX showed no sign of worry, so markets are treating the pressure as noise for now. Cook has not been formally removed or charged, and that remains the trigger to watch.",
-      "runs_since_update": 0
+      "runs_since_update": 1
     },
     {
       "id": "jobs-stall-no-fed-cushion",
@@ -46,20 +46,10 @@
       "first_seen": "2026-12-04",
       "age_days": 13,
       "summary": "The Fed has now raised rates even though November showed a loss of 6,000 jobs and earlier months were revised down. The Bank of England held at 4% on a 5-4 vote and hinted at a February increase, so the same tightening-into-weakness squeeze runs on both sides of the Atlantic. What is open is whether price pressure cools or job losses deepen enough to stop further hikes.",
-      "runs_since_update": 1
+      "runs_since_update": 2
     }
   ],
   "historical_comps_used": [
-    {
-      "year": "2001",
-      "context": "Telecom companies borrowed heavily to lay fiber-optic cable for internet traffic",
-      "date_used": "2026-11-20"
-    },
-    {
-      "year": "2020",
-      "context": "Between March 9 and March 19, 2020, gold fell roughly 12% alongside stocks as in",
-      "date_used": "2026-11-20"
-    },
     {
       "year": "2025",
       "context": "On April 9, 2025, the administration paused most of its steep new tariffs and th",
@@ -106,14 +96,6 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-14-3",
-      "date_added": "2026-12-14",
-      "condition": "The 10-year Treasury yield closes back above 5.00%.",
-      "meaning": "Rising borrowing costs are again pressuring stocks, ending the brief relief seen today.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-12-15-2",
       "date_added": "2026-12-15",
       "condition": "Gold closes below $3,600.",
@@ -154,14 +136,6 @@
       "outcome": ""
     },
     {
-      "id": "w-2026-12-18-0",
-      "date_added": "2026-12-18",
-      "condition": "The Nasdaq closes above 25,000.",
-      "meaning": "The chip-truce rally has become a genuine recovery from the AI sell-off rather than a one-off bounce.",
-      "status": "open",
-      "outcome": ""
-    },
-    {
       "id": "w-2026-12-18-1",
       "date_added": "2026-12-18",
       "condition": "The dollar index closes above 107.",
@@ -174,6 +148,22 @@
       "date_added": "2026-12-18",
       "condition": "Micron falls 5% or more the session after its earnings report.",
       "meaning": "Chip demand does not justify the rebound, and the AI-spending backlash restarts.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-21-2",
+      "date_added": "2026-12-21",
+      "condition": "The VIX closes above 20.",
+      "meaning": "Calm is cracking; the market has started to price the yield and AI risks the 17 reading ignores.",
+      "status": "open",
+      "outcome": ""
+    },
+    {
+      "id": "w-2026-12-21-3",
+      "date_added": "2026-12-21",
+      "condition": "Brent crude closes above $95.",
+      "meaning": "Energy costs would add fresh inflation pressure and make it harder for yields to fall back below 5%.",
       "status": "open",
       "outcome": ""
     }
